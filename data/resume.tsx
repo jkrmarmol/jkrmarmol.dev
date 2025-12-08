@@ -99,7 +99,7 @@ export const DATA = {
       location: "On-site",
       title: "Tech Associate",
       logoUrl: "/images/mayan.png",
-      start: "Nov 11, 2025",
+      start: "Nov 2025",
       end: "Present",
       description: "",
     },
@@ -480,7 +480,7 @@ export const DATA = {
   hackathons: [
     {
       title: `National Development Company - “Breaking Enigma 2025” - National Hackathon Competition - Top 5 Creative Industry Track`,
-      dates: "Nov 12nd - Dec 2025",
+      dates: "Nov 12th - Dec 2025",
       location: "Marikina, Philippines",
       description:
         "Our project is a smart digital security and file management platform designed for both companies and creative individuals. It protects sensitive files, artworks, and project materials through advanced encryption and invisible watermarking.",
